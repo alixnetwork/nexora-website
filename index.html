@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Technologies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Nexora</div>
+
+        <div class="nav-right">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="langBtn">AR</button>
+        </div>
+    </nav>
+
+    <div id="home" class="hero">
+        <h1>Nexora Technologies</h1>
+
+        <p>Building the Future of IT Solutions</p>
+
+        <div class="buttons">
+            <button class="btn primary">Our Services</button>
+            <button class="btn secondary">Contact Us</button>
+        </div>
+    </div>
+
+    <div id="services" class="services">
+
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>Networks</h3>
+            <p>Enterprise network infrastructure solutions.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔒</div>
+            <h3>Cybersecurity</h3>
+            <p>Protecting your business and digital assets.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">☁️</div>
+            <h3>Cloud</h3>
+            <p>Modern cloud technologies and services.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>IT Support</h3>
+            <p>Professional support and maintenance.</p>
+        </div>
+
+    </div>
+
+    <section id="about" class="about">
+
+        <h2>About Nexora</h2>
+
+        <p>
+            Nexora Technologies delivers modern IT solutions including
+            networking, cybersecurity, cloud services, and technical support.
+        </p>
+<section class="projects">
+
+    <h2>Our Projects</h2>
+
+    <div class="project-boxes">
+
+        <div class="project-card">
+            <h3>🌐 Network Infrastructure</h3>
+            <p>
+                Designed and implemented enterprise network solutions
+                with secure connectivity and scalability.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>☁️ Cloud Migration</h3>
+            <p>
+                Migrated business applications and services to modern
+                cloud environments.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>🔒 Cybersecurity Assessment</h3>
+            <p>
+                Performed security audits and risk assessments to
+                strengthen digital protection.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+    </section>
+
+    <section class="stats">
+
+        <div class="stat-box">
+            <h2>500+</h2>
+            <p>Projects Completed</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>99%</h2>
+            <p>System Uptime</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>24/7</h2>
+            <p>Technical Support</p>
+        </div>
+
+    </section>
+
+    <section class="founder">
+
+        <img src="images/profile.png" alt="Founder">
+
+        <h2>Ali Alamri</h2>
+
+        <h3>Founder & Chairman of the Board</h3>
+
+        <p>
+            Building innovative technology solutions and driving digital transformation.
+        </p>
+
+    </section>
+
+    <section id="contact" class="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-boxes">
+
+            <div class="contact-card">
+                <h3>📧 Email</h3>
+                <p>info@nexora.com</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>📞 Phone</h3>
+                <p>+966 50 123 4567</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>📍 Location</h3>
+                <p>Jeddah, Saudi Arabia</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Nexora Technologies. All Rights Reserved.</p>
+    </footer>
+<script>
+
+let isArabic = false;
+
+document.getElementById("langBtn").onclick = function () {
+
+    if (!isArabic) {
+
+        document.querySelector(".hero h1").innerText = "نيكسورا للتقنيات";
+        document.querySelector(".hero p").innerText = "نبني مستقبل حلول تقنية المعلومات";
+document.querySelector(".about h2").innerText = "من نحن";
+
+document.querySelector(".founder h3").innerText =
+"المؤسس ورئيس مجلس الإدارة";
+
+document.querySelector(".contact h2").innerText =
+"تواصل معنا";
+
+document.querySelector(".projects h2").innerText =
+"مشاريعنا";
+        document.querySelectorAll("nav ul li a")[0].innerText = "الرئيسية";
+        document.querySelectorAll("nav ul li a")[1].innerText = "الخدمات";
+        document.querySelectorAll("nav ul li a")[2].innerText = "من نحن";
+        document.querySelectorAll("nav ul li a")[3].innerText = "تواصل معنا";
+
+        document.getElementById("langBtn").innerText = "EN";
+
+        isArabic = true;
+
+    } else {
+
+        document.querySelector(".hero h1").innerText = "Nexora Technologies";
+        document.querySelector(".hero p").innerText = "Building the Future of IT Solutions";
+        document.querySelector(".about h2").innerText =
+"About Nexora";
+
+document.querySelector(".founder h3").innerText =
+"Founder & Chairman of the Board";
+
+document.querySelector(".contact h2").innerText =
+"Contact Us";
+
+document.querySelector(".projects h2").innerText =
+"Our Projects";
+
+        document.querySelectorAll("nav ul li a")[0].innerText = "Home";
+        document.querySelectorAll("nav ul li a")[1].innerText = "Services";
+        document.querySelectorAll("nav ul li a")[2].innerText = "About";
+        document.querySelectorAll("nav ul li a")[3].innerText = "Contact";
+
+        document.getElementById("langBtn").innerText = "AR";
+
+        isArabic = false;
+    }
+};
+
+</script>
+</body>
+
+</html>
